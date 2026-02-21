@@ -1,0 +1,50 @@
+.contact {
+  padding: 5rem 1.5rem;
+  background: rgba(30, 41, 59, 0.3);
+}
+
+.contact__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact__title {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.75rem;
+  color: var(--color-text);
+}
+
+.contact__text {
+  font-size: 1.0625rem;
+  color: var(--color-text-muted);
+  margin: 0 0 2rem;
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.contact__link {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-accent);
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  border: 2px solid rgba(251, 191, 36, 0.3);
+  border-radius: 8px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.contact__link:hover {
+  background: rgba(251, 191, 36, 0.1);
+  border-color: var(--color-accent);
+}
