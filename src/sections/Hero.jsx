@@ -9,7 +9,7 @@ export default function Hero() {
     <section id="hero" className="hero">
       <div className="hero__content">
         <p className="hero__greeting">Hi, I'm</p>
-        <h1 className="hero__title">Your Name</h1>
+        <h1 className="hero__title">Fatima Mehwish</h1>
         <p className="hero__tagline">
           Frontend Developer &amp; UI enthusiast. I build clean, fast web experiences.
         </p>

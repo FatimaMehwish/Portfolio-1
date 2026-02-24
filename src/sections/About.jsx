@@ -1,6 +1,6 @@
 import './About.css'
 
-const skills = ['React', 'JavaScript', 'CSS', 'HTML', 'Vite', 'Git']
+const skills = ['HTML', 'CSS', 'JavaScript', 'React', 'Git']
 
 export default function About() {
   return (

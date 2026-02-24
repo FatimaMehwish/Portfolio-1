@@ -10,12 +10,12 @@ export default function Contact() {
         </p>
         <div className="contact__links">
           <a href="mailto:hello@example.com" className="contact__link">
-            hello@example.com
+           Bibimehwish1100@gmail.com
           </a>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="contact__link">
+          <a href="https://github.com/FatimaMehwish" target="_blank" rel="noopener noreferrer" className="contact__link">
             GitHub
           </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="contact__link">
+          <a href="https://www.linkedin.com/in/fatima-mehwish-a65b7a302" target="_blank" rel="noopener noreferrer" className="contact__link">
             LinkedIn
           </a>
         </div>
